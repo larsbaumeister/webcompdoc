@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>webcompdoc</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand">webcompdoc</div>
+
+    <div class="url-section">
+      <input
+        type="url"
+        id="bundle-url"
+        placeholder="https://example.com/bundle.mjs"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="load-btn">Load</button>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+
+    <div class="section-label">Components</div>
+    <nav id="components-list"></nav>
+  </aside>
+
+  <main id="main">
+    <div id="empty-state" class="empty-state">
+      <div class="empty-icon">⬡</div>
+      <p>Enter a bundle URL to discover web components</p>
+    </div>
+
+    <div id="preview-pane" class="preview-pane hidden">
+      <header class="preview-header">
+        <code id="preview-tag"></code>
+      </header>
+
+      <section>
+        <div class="section-label">Preview</div>
+        <div id="preview-box" class="preview-box"></div>
+      </section>
+
+      <section>
+        <div class="section-label">Attributes</div>
+        <div id="attrs-grid" class="attrs-grid"></div>
+      </section>
+
+      <section>
+        <div class="section-label">Usage</div>
+        <pre id="usage-snippet" class="usage-snippet"></pre>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
